@@ -1,5 +1,4 @@
 services:
-
   db:
     image: mysql:8.0
     restart: always
@@ -10,14 +9,26 @@ services:
       MYSQL_ROOT_PASSWORD: rootpass
     ports:
       - "3306:3306"
-
+    volumes:
+      - mysql_data:/var/lib/mysql
 
   app:
     image: forex-trading:latest
     container_name: app
+    restart: always
     ports:
       - "8000:8000"
+    depends_on:
+      - db
+    environment:
+      DB_HOST: db
+      DB_NAME: forexdb
+      DB_USER: forexuser
+      DB_PASSWORD: forexpass
+      DB_PORT: 3306
+      
     env_file:
       - /var/lib/jenkins/workspace/.env
 
-
+volumes:
+  mysql_data:
