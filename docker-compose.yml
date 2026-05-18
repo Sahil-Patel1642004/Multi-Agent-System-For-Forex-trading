@@ -27,8 +27,8 @@ services:
       DB_PASSWORD: forexpass
       DB_PORT: 3306
       
-    env_file:
-      - /var/lib/jenkins/workspace/.env
+    # env_file:
+    #   - /var/lib/jenkins/workspace/.env
 
 volumes:
   mysql_data:
