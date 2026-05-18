@@ -1,0 +1,11 @@
+services:
+
+  app:
+    image: forex-trading:latest
+    container_name: app
+    ports:
+      - "8000:8000"
+    env_file:
+      - /var/lib/jenkins/workspace/.env
+
+
