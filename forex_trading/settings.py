@@ -88,7 +88,7 @@ DATABASES = {
         "NAME": "forexdb",
         "USER": "forexuser",
         "PASSWORD": "forexpass",
-        "HOST": "db",   # <-- localhost nai, db
+        "HOST": "db",   
         "PORT": "3306",
     }
 }
