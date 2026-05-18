@@ -85,10 +85,10 @@ WSGI_APPLICATION = 'forex_trading.wsgi.application'
 DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.mysql",
-        "NAME":   "forex_agent",
-        "USER":"root",
-        "PASSWORD":"",
-        "HOST": "localhost",
+        "NAME": "forexdb",
+        "USER": "forexuser",
+        "PASSWORD": "forexpass",
+        "HOST": "db",   # <-- localhost nai, db
         "PORT": "3306",
     }
 }
